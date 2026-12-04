@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Birthday Surprise 🎀</title>
+
+    <link rel="stylesheet" href="style.css?v=5">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- DARK INTRO SCREEN -->
+    <div class="music-gate" id="musicGate">
+
+        <div class="star-field" id="starField"></div>
+        <div class="gate-glow"></div>
+
+        <div class="gate-content">
+
+            <div class="gate-sparkle">
+                .ᐟ𖤐࣪ ˗ˏˋ ♡ ˎˊ˗ ࣪𖤐.ᐟ
+            </div>
+
+            <h2>well- I have something for you...</h2>
+
+            <p>But first, let's set the moooodddddddd ♡</p>
+
+            <div class="gate-instruction">
+                Click the music button on top right corner to begin
+            </div>
+
+        </div>
+
+        <div class="heart-arrow">
+            <span class="heart-symbol">𑣲𝄞</span>
+            <span class="arrow-symbol">➹</span>
+        </div>
+
+    </div>
+
+
+    <!-- STAR EXPLOSION -->
+    <div id="starBurst" class="star-burst"></div>
+
+
+    <!-- MUSIC BUTTON -->
+    <button id="musicToggle" class="music-toggle" type="button">
+        ♫ Music OFF
+    </button>
+
+
+    <!-- FLOATING HEARTS / PETALS -->
+    <div class="floating-hearts" id="hearts"></div>
+
+
+    <!-- WELCOME SCREEN -->
+    <section class="hero" id="home">
+
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="orb orb3"></div>
+
+        <div class="hero-content">
+
+            <p class="small-text">
+                ✨ MUEHEHEHEHE A LITTLE BIT OF SOMETHING FOR YOU MY SUNN ✨
+            </p>
+
+            <h1 class="birthday-heading">
+                <span class="hb-line">Happy Birthday</span>
+                <span class="name-wrap">
+                    <span class="name-highlight">Ankit</span>
+                    
+                    <i class="name-spark" style="--x:4%;--y:6%;--s:22px;--d:3.40s">✦</i>
+                    <i class="name-spark" style="--x:96%;--y:4%;--s:28px;--d:3.73s">✧</i>
+                    <i class="name-spark" style="--x:-6%;--y:50%;--s:16px;--d:4.06s">♡</i>
+                    <i class="name-spark" style="--x:104%;--y:56%;--s:20px;--d:4.39s">✦</i>
+                    <i class="name-spark" style="--x:16%;--y:102%;--s:18px;--d:4.72s">✧</i>
+                    <i class="name-spark" style="--x:84%;--y:104%;--s:24px;--d:5.05s">✦</i>
+                    <i class="name-spark" style="--x:32%;--y:-8%;--s:20px;--d:5.38s">⋆</i>
+                    <i class="name-spark" style="--x:64%;--y:-10%;--s:16px;--d:5.71s">✧</i>
+                    <i class="name-spark" style="--x:50%;--y:110%;--s:14px;--d:6.04s">♡</i>
+                    <i class="name-spark" style="--x:-2%;--y:20%;--s:14px;--d:6.37s">✦</i>
+                    <i class="name-spark" style="--x:100%;--y:26%;--s:16px;--d:6.70s">✧</i>
+                    <i class="name-spark" style="--x:8%;--y:80%;--s:22px;--d:7.03s">⋆</i>
+                </span>
+            </h1>
+
+            <p class="subtitle">
+                Lalalala looks like someone made something special for someone special~
+            </p>
+
+            <button class="main-btn" type="button" onclick="startSurprise()">
+                Tap to open 💌
+            </button>
+
+            <p class="tiny-text">
+                Psst... do not peak ahead oky? Watch everything carefullyyyyy!
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- LETTER SECTION WITH ENVELOPE -->
+    <section class="letter-section hidden" id="letter">
+
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+
+        <div class="section-heading">
+
+            <p class="small-text">
+                A MESSAGE FOR YOU
+            </p>
+
+            <h2>
+                To my one and only sunnnnnnnn 💗
+            </h2>
+
+        </div>
+
+
+        <!-- ENVELOPE -->
+        <div class="envelope" id="envelope" onclick="openLetter()">
+
+            <div class="envelope-glow"></div>
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper">
+
+                <span>Dear Ankitty,</span>
+
+                <p>
+                    Today is all about you.
+                    Well, for me, everyday is all about YOUUUUU.
+                    But, consider this is a tiny reminder that you deserve all the happiness this world has to offer.
+                    Not just today, but everyday and forever.
+                </p>
+
+                <span>With lots of wishes 💌</span>
+
+            </div>
+
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-heart">♥</div>
+
+        </div>
+
+
+        <p class="instruction" id="envelopeInstruction">
+            Click the envelope to open it!
+        </p>
+
+        <p class="tiny-text" id="envelopeHint">
+            I got something for youuuu ♡
+        </p>
+
+        <button class="main-btn hidden" id="letterNext" type="button" onclick="showSection('jar')">
+            One more surprise ✨
+        </button>
+
+    </section>
+
+
+    <!-- FIREFLY JAR -->
+    <section class="jar-section hidden" id="jar">
+
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+
+        <div class="dream-sparkles" id="jarSparkles"></div>
+
+        <p class="small-text">A LITTLE MAGIC</p>
+
+        <h2>Little lights for you 🌙</h2>
+
+        <p class="jar-instruction" id="jarInstruction">
+            Tap the fireflies to set them free
+        </p>
+
+        <div class="jar-stage" id="jarStage">
+
+            <div class="jar-lid"></div>
+            <div class="jar-neck"></div>
+            <div class="jar-body"></div>
+
+        </div>
+
+        <p class="firefly-note" id="fireflyNote"></p>
+
+        <p class="firefly-count" id="fireflyCount">0 / 6 lights set free</p>
+
+        <button class="main-btn hidden" id="jarNextBtn" type="button">
+            Next 📸
+        </button>
+
+    </section>
+
+
+    <!-- POLAROID MEMORIES -->
+    <section class="memories-section hidden" id="memories">
+
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="orb orb3"></div>
+
+        <p class="small-text">Some of my favourite moments with you (On Roblox cus we cann't meet in real life-) </p>
+
+        <h2>Little memories 📸</h2>
+
+        <div class="polaroid-board" id="polaroidBoard"></div>
+
+        <p class="tiny-text">tap a polaroid to look closer ♡</p>
+
+        <button class="main-btn hidden" id="memoriesNextBtn" type="button">
+            Now for the cake 🎂
+        </button>
+
+    </section>
+
+
+    <!-- CAKE + WISH SECTION -->
+    <section class="cake-section hidden" id="cake">
+
+        <div class="section-heading">
+
+            <p class="small-text">
+                NOW FOR THE BEST PART
+            </p>
+
+            <h2>Make a wish ✨</h2>
+
+        </div>
+
+        <p class="cake-instruction" id="cakeInstruction">
+            Tap the button below and make a wish 🌠
+        </p>
+
+        <div class="cake-stage" id="cakeStage">
+
+            <div class="cake-glow"></div>
+
+            <div class="cake" id="cake">
+
+                <div class="tier tier-top">
+                    <div class="candles" id="candles"></div>
+                </div>
+
+                <div class="tier tier-mid"></div>
+
+                <div class="tier tier-bottom"></div>
+
+                <div class="cake-plate"></div>
+
+            </div>
+
+        </div>
+
+        <div class="wish-box" id="wishBox">
+
+            <button class="main-btn" id="wishBtn" type="button">
+                🌠 Make a wish
+            </button>
+
+        </div>
+
+        <div class="wish-result" id="wishResult">
+
+            <p class="wish-line">
+                Your wish is floating up to the stars ✨
+            </p>
+
+            <button class="main-btn" id="continueBtn" type="button" onclick="showSection('lanterns')">
+                Continue 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKY LANTERNS + COUPONS -->
+    <section class="lantern-section hidden" id="lanterns">
+
+        <div class="moon"></div>
+
+        <div class="dream-sparkles" id="lanternSparkles"></div>
+
+        <p class="small-text">SEND YOUR WISH UP</p>
+
+        <h2>Sky lanterns 🏮</h2>
+
+        <p class="jar-instruction" id="lanternInstruction">
+            Tap a lantern to send it into the night sky...
+        </p>
+
+        <div class="lantern-row" id="lanternRow"></div>
+
+        <p class="firefly-count" id="couponCount">🎟️ 0 / 5 coupons collected</p>
+
+        <div class="coupon-chips" id="couponChips"></div>
+
+        <button class="main-btn hidden" id="lanternNextBtn" type="button">
+            Continue 💌
+        </button>
+
+    </section>
+
+
+    <!-- CHOICE: KEEP OR SKIP THE MUSIC -->
+    <section class="choice-section hidden" id="choice">
+
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+
+        <p class="small-text">BEFORE YOU GO</p>
+
+        <h2>Shall the music stay? 🎶</h2>
+
+        <p class="choice-sub">
+            The song isn't over yet... stay a little longer, or skip ahead?
+        </p>
+
+        <div class="choice-actions">
+
+            <button class="main-btn" id="keepMusicBtn" type="button">
+                🎧 Keep listening
+            </button>
+
+            <button class="main-btn ghost-btn" id="skipMusicBtn" type="button">
+                ⏭ Skip the music
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- DREAMY LISTENING PAGE -->
+    <section class="dream-section hidden" id="dream">
+
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="orb orb3"></div>
+
+        <div class="dream-sparkles" id="dreamSparkles"></div>
+        <div class="dream-hearts" id="dreamHearts"></div>
+
+        <div class="dream-center">
+
+            <div class="dream-heart-wrap">
+                <span class="ring r1"></span>
+                <span class="ring r2"></span>
+                <span class="ring r3"></span>
+                <span class="dream-heart">💗</span>
+            </div>
+
+            <h2 class="dream-title">Just listen...</h2>
+
+            <p class="dream-line" id="dreamLine">close your eyes and let it wash over you</p>
+
+            <div class="dream-progress">
+                <div class="dream-progress-bar" id="dreamProgress"></div>
+            </div>
+
+            <p class="dream-time" id="dreamTime">0:00</p>
+
+            <button class="main-btn hidden" id="dreamNextBtn" type="button">
+                Next 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- VOICE NOTE PAGE -->
+    <section class="voice-section hidden" id="voice">
+
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="orb orb3"></div>
+
+        <div class="section-heading voice-heading">
+            <p class="small-text">A VOICE NOTE</p>
+            <h2>Just for you 🎙️</h2>
+        </div>
+
+        <div class="voice-card" id="voiceCard">
+
+            <audio id="voiceAudio" preload="metadata">
+                <source src="voice.mp3" type="audio/mpeg">
+            </audio>
+
+            <div class="voice-top">
+
+                <div class="voice-disc" id="voiceDisc"><span>♥</span></div>
+
+                <div class="voice-meta">
+                    <p class="voice-title">for you, with love</p>
+                    <p class="voice-sub" id="voiceStatus">tap play to listen</p>
+                </div>
+
+            </div>
+
+            <div class="voice-wave" id="voiceWave"></div>
+
+            <div class="voice-times">
+                <span id="voiceCurrent">0:00</span>
+                <span id="voiceTotal">0:00</span>
+            </div>
+
+            <div class="voice-controls">
+
+                <button class="voice-btn" id="voiceBack" type="button" aria-label="Back 10 seconds">⟲ 10</button>
+
+                <button class="voice-btn voice-play" id="voicePlay" type="button" aria-label="Play">▶</button>
+
+                <button class="voice-btn" id="voiceFwd" type="button" aria-label="Forward 10 seconds">10 ⟳</button>
+
+            </div>
+
+            <button class="voice-speed" id="voiceSpeed" type="button" aria-label="Playback speed">1x</button>
+
+        </div>
+
+        <p class="voice-end" id="voiceEnd">That's all, for now... Happy Birthday once more 💗</p>
+
+        <button class="main-btn hidden" id="voiceNextBtn" type="button" onclick="showSection('finale')">
+            One last thing 🎆
+        </button>
+
+    </section>
+
+
+    <!-- FIREWORKS FINALE -->
+    <section class="finale-section hidden" id="finale">
+
+        <canvas id="fireworksCanvas"></canvas>
+
+        <button class="fw-sound" id="fwSound" type="button" aria-label="Toggle sound">🔊</button>
+
+        <div class="finale-content">
+
+            <h2 class="finale-title" id="finaleTitle"></h2>
+
+            <p class="finale-hint">tap anywhere to launch a firework 🎆</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FULL-SCREEN LETTER READER -->
+    <div class="letter-reader" id="letterReader" aria-hidden="true">
+
+        <button
+            class="reader-close"
+            type="button"
+            onclick="closeLetterReader()"
+            aria-label="Close letter">
+            ×
+        </button>
+
+
+        <div class="letter-book">
+
+            <div class="letter-sheet">
+
+                <div class="letter-pages" id="letterPages">
+
+                    <!-- PAGE 1 -->
+                    <article class="letter-page active">
+
+                        <p class="letter-eyebrow">
+                            A LITTLE SOMETHING, JUST FOR YOU
+                        </p>
+
+                        <div class="letter-flower">✿</div>
+
+                        <h2>To my only special one</h2>
+
+                        <div class="letter-divider">♡</div>
+
+                        <div class="letter-body">
+
+                            <p class="letter-greeting">
+                                Dear Ankit,
+                            </p>
+
+                            <p>
+                                Happy birthday to you.
+                                Being honest, there is a lot in my mind and in my heart that's needed to be said out loud. But since I can't say everything to you, let this represent those words I'm unable to speak.
+                                You deserve all the happiness, all the success and everything that makes you happy. I wishhhh this becomes an addition to that happiness. :)
+                            </p>
+
+                            <p>
+                                May this new chapter bring you beautiful
+                                surprises, people who make you smile,
+                                moments you wish could last a little longer,
+                                and countless reasons to feel proud of yourself.
+                                Just keep being yourself because you are the reason why my world has started feeling a lot more brighter than it did before.
+                                You are the reason of my smile and I hope to be the same for youuu one day. ♡
+                            </p>
+
+                        </div>
+
+                        <span class="letter-page-number">01</span>
+
+                    </article>
+
+
+                    <!-- PAGE 2 -->
+                    <article class="letter-page">
+
+                        <p class="letter-eyebrow">
+                            Thodu sa aur bs-
+                        </p>
+
+                        <div class="letter-flower">✿</div>
+
+                        <h2>Stay golden alwaysss, my sun.</h2>
+
+                        <div class="letter-divider">♡</div>
+
+                        <div class="letter-body">
+
+                            <p class="letter-greeting">
+                                A little reminder,
+                            </p>
+
+                            <p>
+                                I hope you never run out of things to look
+                                forward to, little adventures to go on,
+                                or reasons to laugh until your cheeks hurt.
+                            </p>
+
+                            <p>
+                                I hope the coming year is full of unexpected
+                                happiness, exciting opportunities, and
+                                memories that you'll look back on fondly.
+                            </p>
+
+                            <p>
+                                And whenever things get a little overwhelming,
+                                remember that you are capable of so much more
+                                than you give yourself credit for.
+                            </p>
+
+                        </div>
+
+                        <p class="letter-signoff">
+                            You deserve the best ♡
+                        </p>
+
+                        <span class="letter-page-number">02</span>
+
+                    </article>
+
+
+                    <!-- PAGE 3 -->
+                    <article class="letter-page">
+
+                        <p class="letter-eyebrow">
+                            ONE LAST THING
+                        </p>
+
+                        <div class="letter-flower">✿</div>
+
+                        <h2>I am so grateful to have you in my life.</h2>
+
+                        <div class="letter-divider">♡</div>
+
+                        <div class="letter-body">
+
+                            <p class="letter-greeting">
+                                Before you go...
+                            </p>
+
+                            <p>
+                                Thank you for being you. I hope today reminds
+                                you how much you deserve to be celebrated.
+                            </p>
+
+                            <p>
+                                May this birthday be the beginning of a year
+                                filled with good people, beautiful moments,
+                                new experiences, and all the happiness
+                                you've been wishing for.
+                            </p>
+
+                            <p>
+                                Have the loveliest birthday.
+                            </p>
+
+                        </div>
+
+                        <p class="letter-signoff">
+                            With lots of wishes and care ♡
+                        </p>
+
+                        <span class="letter-page-number">03</span>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="page-arrow page-arrow-left"
+                id="prevLetterPage"
+                type="button"
+                onclick="changeLetterPage(-1)"
+                aria-label="Previous page">
+                ‹
+            </button>
+
+            <button
+                class="page-arrow page-arrow-right"
+                id="nextLetterPage"
+                type="button"
+                onclick="changeLetterPage(1)"
+                aria-label="Next page">
+                ›
+            </button>
+
+            <p class="page-counter" id="pageCounter">
+                01 / 03
+            </p>
+
+        </div>
+
+
+        <p class="reader-footer">
+            A little note, folded with care ♡
+        </p>
+
+    </div>
+
+
+    <!-- COUPON SCRATCH CARD (outside sections so it can overlay everything) -->
+    <div class="coupon-overlay" id="couponOverlay">
+
+        <div class="coupon-wrap">
+
+            <p class="coupon-eyebrow">your lantern brought you a coupon 🎟️</p>
+
+            <div class="coupon-card">
+
+                <div class="coupon-content">
+                    <span class="coupon-emoji" id="couponEmoji"></span>
+                    <h3 id="couponTitle"></h3>
+                    <p id="couponText"></p>
+                    <small>valid forever ♡</small>
+                </div>
+
+                <canvas class="scratch-canvas" id="scratchCanvas"></canvas>
+
+                <span class="notch notch-l"></span>
+                <span class="notch notch-r"></span>
+
+            </div>
+
+            <p class="coupon-hint" id="couponHint">scratch to reveal ✨</p>
+
+            <button class="main-btn hidden" id="couponKeepBtn" type="button">
+                Keep it 💌
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js?v=5"></script>
+
+</body>
+</html>
